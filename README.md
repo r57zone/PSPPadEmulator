@@ -22,8 +22,12 @@ Extract the `PSP.Pad.Emulator.1.0.zip` archive to the root of your memory stick.
 | Keyboard + Mouse | 054C:1D51 | keyboard + mouse (one composite device) |
 
 The PSP's USB driver always writes Sony's vendor ID; for the Xbox modes the
-kernel module corrects it in memory right after activation. The PSP hardware cannot act as a real
-USB hub, so keyboard and mouse are two interfaces of one device.
+kernel module corrects it in memory right after activation.
+
+The PSP hardware cannot act as a real USB hub, so keyboard and mouse are two interfaces of one device.
+
+
+**To exit gamepad emulation, press** `PS + Select`.
 
 ## Profiles
 `profiles/<device>/*.ini`, up to 32 per device. `Default` is listed first.
