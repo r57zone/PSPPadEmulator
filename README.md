@@ -44,17 +44,7 @@ Keyboard values: keys (`A`..`Z`, `0`..`9`, `F1`..`F12`, `ENTER`, `ESCAPE`,
 **[Download](https://github.com/r57zone/PSPPadEmulator/releases)**
 
 ## Building
-Using [PSPSDK](https://github.com/pspdev/pspdev): run `make` (output is placed in `dist/`) or `make test` (runs tests on your computer).
-
-Windows utility build command:
-
-    x86_64-w64-mingw32-gcc -O2 -municode -static -s -o tools/isosplit.exe tools/isosplit.c -lcomdlg32
-
-USB descriptor configuration is based on usbhostfs from PSPLINK. See driver/LICENSE-PSPLINK.txt.
-
-## Limitations
-- Read-only, single data track, 2048-byte sectors.
-- The drive always reports itself as a single-layer DVD, even for dual-layer images and CD-sized images.
+`./build.sh` (using the PSPDev toolchain); tests: `tests/run.sh`.
 
 ## Credits
 - [Claude AI](https://claude.ai) - for development assistance.
