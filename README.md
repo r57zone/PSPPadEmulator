@@ -15,9 +15,9 @@ Extract the `PSP.Pad.Emulator.1.0.zip` archive to the root of your memory stick.
 |---|---|---|
 | DualSense | 054C:0CE6 | DualSense |
 | DualShock 4 | 054C:09CC | DualShock 4 |
-| DualShock 3 (PS3) | 054C:0268 | DualShock 3, meant for a PS3 console (untested) |
+| DualShock 3 | 054C:0268 | DualShock 3, meant for a PS3 console |
 | Xbox 360 | 045E:028E | XInput controller |
-| Xbox One | 045E:028E | XInput controller, same as 360 (GIP not implemented) |
+| Xbox One | 045E:028E | XInput controller, same as 360 |
 | DInput | 054C:1D50 | generic HID gamepad |
 | Keyboard + Mouse | 054C:1D51 | keyboard + mouse (one composite device) |
 
@@ -57,9 +57,9 @@ USB descriptor configuration is based on usbhostfs from PSPLINK. See driver/LICE
 - The drive always reports itself as a single-layer DVD, even for dual-layer images and CD-sized images.
 
 ## Credits
-- [Claude AI](https://claude.ai) — for development assistance.
-- [Gemini](https://gemini.google.com/) — for icon.
-- [ChatGPT](https://chatgpt.com) — for consultations.
+- [Claude AI](https://claude.ai) - for development assistance.
+- [OpenStickCommunity](https://github.com/OpenStickCommunity/GP2040-CE) - for technical information about controllers.
+- [ChatGPT](https://chatgpt.com) - for consultations.
 
 ## Feedback
 `r57zone@gmail.com`

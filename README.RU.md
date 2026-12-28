@@ -14,9 +14,9 @@
 |---|---|---|
 | DualSense | 054C:0CE6 | DualSense |
 | DualShock 4 | 054C:09CC | DualShock 4 |
-| DualShock 3 (PS3) | 054C:0268 | DualShock 3, предназначен для консоли PS3 (не тестировался) |
+| DualShock 3 | 054C:0268 | DualShock 3, предназначен для консоли PS3 |
 | Xbox 360 | 045E:028E | Контроллер XInput |
-| Xbox One | 045E:028E | Контроллер XInput, аналогично Xbox 360 (GIP не реализован) |
+| Xbox One | 045E:028E | Контроллер XInput, аналогично Xbox 360 |
 | DInput | 054C:1D50 | Универсальный HID-геймпад |
 | Клавиатура + мышь | 054C:1D51 | Клавиатура + мышь (одно составное устройство) |
 
@@ -62,6 +62,7 @@ USB-драйвер PSP всегда записывает идентификат�
 
 ## Благодарности
 - [Claude AI](https://claude.ai) — за разработку.
+- [OpenStickCommunity](https://github.com/OpenStickCommunity/GP2040-CE) — за техническую информацию о контроллерах.
 - [ChatGPT](https://chatgpt.com) — за консультации.
 
 ## Обратная связь
